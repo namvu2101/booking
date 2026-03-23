@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "booking-62df4",
+          "appId": "1:598081884798:android:0ac707c7faa43db61b3e2f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "booking-62df4",
+          "appId": "1:598081884798:ios:dc40ddd44181381f1b3e2f",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "booking-62df4",
+          "appId": "1:598081884798:ios:dc40ddd44181381f1b3e2f",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "booking-62df4",
+          "configurations": {
+            "android": "1:598081884798:android:0ac707c7faa43db61b3e2f",
+            "ios": "1:598081884798:ios:dc40ddd44181381f1b3e2f",
+            "macos": "1:598081884798:ios:dc40ddd44181381f1b3e2f",
+            "web": "1:598081884798:web:de6aabeaef246f701b3e2f",
+            "windows": "1:598081884798:web:1022f8cd7729e4a71b3e2f"
+          }
+        }
+      }
+    }
+  }
+}

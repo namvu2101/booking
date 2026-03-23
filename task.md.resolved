@@ -1,0 +1,9 @@
+# Create Common Shared Widgets Base
+
+- [x] Analyze existing widgets in `lib/shared/widgets`
+- [ ] Implement `AppInput` (Refine existing `app_form_input` into a solid base)
+- [ ] Implement `AppDatePicker` (Create/refine `app_form_date_picker`)
+- [ ] Implement `AppImagePicker`
+- [ ] Implement a base `AppButton` (if needing improvement over existing)
+- [ ] Export all shared widgets from a barrel file (`lib/shared/widgets/widgets.dart`) for easy imports.
+
